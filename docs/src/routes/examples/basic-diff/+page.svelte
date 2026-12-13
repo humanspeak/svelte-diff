@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'START',
         title: { prefix: 'basic ', accent: 'diff', end: '.' },
-        description: 'Start with two plain strings and let `SvelteDiff` own the comparison. Semantic cleanup makes the result readable while stable classes provide the styling hooks.',
+        description: 'Start with two plain strings and let `SvelteDiff` own the comparison. Semantic cleanup makes the result readable while stable classes provide the styling hooks. See [Getting Started](/docs/getting-started) and the [SvelteDiff API](/docs/api/svelte-diff).',
         snippet: demo,
         codeSnippet: code,
         notes,

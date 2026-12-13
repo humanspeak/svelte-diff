@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'PATTERNS',
         title: { prefix: 'expected ', accent: 'values', end: '.' },
-        description: 'Named patterns distinguish intentional dynamic values from genuine edits. Successful matches get expected styling and structured captures; invalid formats remain visible as normal diffs.',
+        description: 'Named patterns distinguish intentional dynamic values from genuine edits. Successful matches get expected styling and structured captures; invalid formats remain visible as normal diffs. Read the [Expected Patterns guide](/docs/guides/expected-patterns) and [Types & Exports](/docs/api/types).',
         snippet: demo,
         codeSnippet: code,
         notes,

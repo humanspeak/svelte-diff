@@ -51,7 +51,8 @@ Enable `cleanupSemantic` to make edits in prose easier to read:
 
 By default, removed text is red with a strike-through, inserted text is green, and unchanged text
 is unstyled. Unstyled unchanged text uses compact DOM without wrapper spans; pass
-`compact={false}` when migrating selectors or styles that require the legacy equal spans. Text is
+`compact={false}` when migrating selectors or styles that require the legacy equal spans (see the
+[Migration Guide](/docs/migration)). Text is
 escaped by Svelte; the component does not inject an HTML string.
 
 Try the [live diff viewer](/#compare-two-strings) or the [basic diff example](/examples/basic-diff).
@@ -119,6 +120,7 @@ Use child snippets when you need different elements, attributes, icons, or anima
 ## Next steps
 
 - [SvelteDiff API](/docs/api/svelte-diff) — every prop and precedence rule
+- [Migration Guide](/docs/migration) — upgrade from `0.3.x`, `SvelteDiffMatchPatch`, or a manual `diff-match-patch` loop
 - [Expected Patterns](/docs/guides/expected-patterns) — separate intentional variation from real changes
 - [Cleanup Modes](/docs/guides/cleanup) — choose semantic, efficiency, or raw output
 - [Interactive Examples](/examples) — edit values and inspect real output

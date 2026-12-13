@@ -138,7 +138,7 @@ The group name is passed to the expected snippet and its matched value appears i
 
 ## Deprecated aliases
 
-`SvelteDiffMatchPatch` and the `SvelteDiffMatchPatch*` type names remain available for compatibility. New code should use `SvelteDiff` and the shorter `SvelteDiff*` types.
+`SvelteDiffMatchPatch` and the `SvelteDiffMatchPatch*` type names remain available for compatibility. New code should use `SvelteDiff` and the shorter `SvelteDiff*` types. See the [Migration Guide](/docs/migration) for renaming steps, `compact={false}` opt-out, and moving off a manual `diff-match-patch` loop.
 
 ## Mode and capture semantics
 

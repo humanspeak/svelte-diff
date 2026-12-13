@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'REACTIVE',
         title: { prefix: 'live ', accent: 'editor', end: '.' },
-        description: 'Two rune-backed textareas feed `SvelteDiff` directly. Edit either document and normal Svelte reactivity produces the next comparison without an imperative recompute call.',
+        description: 'Two rune-backed textareas feed `SvelteDiff` directly. Edit either document and normal Svelte reactivity produces the next comparison without an imperative recompute call. See [Getting Started](/docs/getting-started) and [Timing & Performance](/docs/guides/performance).',
         snippet: demo,
         codeSnippet: code,
         notes,

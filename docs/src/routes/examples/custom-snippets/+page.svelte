@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'RENDERING',
         title: { prefix: 'custom ', accent: 'snippets', end: '.' },
-        description: 'Direct Svelte 5 snippets replace the fallback renderer one segment at a time. Own the markup you need while every omitted segment keeps its default behavior.',
+        description: 'Direct Svelte 5 snippets replace the fallback renderer one segment at a time. Own the markup you need while every omitted segment keeps its default behavior. Read the [Custom Rendering guide](/docs/guides/custom-rendering) and [SvelteDiff API](/docs/api/svelte-diff).',
         snippet: demo,
         codeSnippet: code,
         notes,

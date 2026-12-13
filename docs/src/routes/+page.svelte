@@ -206,7 +206,7 @@ Owner: Developer Experience`
                 </p>
                 <div class="actions">
                     <a class="primary" href="/docs/getting-started">get started ↗</a>
-                    <a href="/examples">examples</a>
+                    <a href="/examples">live diff examples</a>
                     <a href="/docs/api/svelte-diff">api reference</a>
                     <a href="/compare">compare</a>
                     <button type="button" onclick={copyInstall}>

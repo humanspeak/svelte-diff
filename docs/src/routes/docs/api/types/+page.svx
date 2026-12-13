@@ -82,7 +82,7 @@ CodeDiff defaults to word mode, plaintext, timeout 1, semantic cleanup false,
 and efficiency 0. `ariaLabel` defaults to Code differences. Source is always
 literal. The root does not re-export this component or load optional TanStack
 at runtime. See the [CodeDiff API](/docs/api/code-diff) and
-[guide](/docs/guides/code-diffs).
+[code diffs guide](/docs/guides/code-diffs).
 
 ## `SvelteDiffMode`
 
