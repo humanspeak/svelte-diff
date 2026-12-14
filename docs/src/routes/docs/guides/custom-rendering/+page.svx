@@ -114,3 +114,11 @@ The direct child snippet wins for `insert`. The renderer map is used for `remove
 The component splits multiline segments and calls `lineBreak` between lines. Override it when your output needs block separation, line numbers, or accessible separators.
 
 Keep `white-space: pre-wrap` on the surrounding output if preserving other whitespace matters.
+
+## Related
+
+- [Custom Snippets example](/examples/custom-snippets) — try direct child snippets with semantic `<del>` and `<ins>` markup
+- [SvelteDiff API](/docs/api/svelte-diff) — full prop list and renderer precedence rules
+- [Types & Exports](/docs/api/types) — `Renderers` and `RendererClasses` TypeScript definitions
+- [Expected Patterns](/docs/guides/expected-patterns) — style named capture groups with the `expected` snippet
+- [Comparisons](/compare) — see how snippet-based rendering compares to `jsdiff`, `diff-match-patch`, and `diff2html`

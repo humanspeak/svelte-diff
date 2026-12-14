@@ -88,7 +88,7 @@ A typical manual integration configures an instance, calls `diff_main`, runs cle
 />
 ```
 
-Move your operation-specific markup into `remove`, `insert`, and `equal` snippets. If your old implementation needs fuzzy matching or patch application, keep the lower-level library for that work—SvelteDiff deliberately exposes only the rendered text-diff use case.
+Move your operation-specific markup into `remove`, `insert`, and `equal` snippets (see [Custom Rendering](/docs/guides/custom-rendering) and the [custom snippets example](/examples/custom-snippets)). If your old implementation needs fuzzy matching or patch application, keep the lower-level library for that work—SvelteDiff deliberately exposes only the rendered text-diff use case. See [Svelte Diff vs diff-match-patch](/compare/vs-diff-match-patch) for the full feature breakdown.
 
 ## Callback field names
 
@@ -101,7 +101,13 @@ Expected patterns are opt-in. Existing plain strings behave exactly as before. O
 ## Verify the migration
 
 1. Confirm both strings update reactively.
-2. Compare cleanup mode output on representative documents.
-3. Check custom snippets per segment type.
-4. Update callback code to the current timing fields.
-5. Add expected patterns only where variation is genuinely intentional.
+2. Compare [cleanup modes](/docs/guides/cleanup) output on representative documents (or preview them in the [cleanup modes example](/examples/cleanup-modes)).
+3. Check custom snippets per segment type using the [SvelteDiff API](/docs/api/svelte-diff) and [Types & Exports](/docs/api/types).
+4. Update callback code to the current timing fields and profile large inputs with the [timing example](/examples/timing).
+5. Add [expected patterns](/docs/guides/expected-patterns) only where variation is genuinely intentional.
+
+## Related
+
+- [Getting Started](/docs/getting-started) — minimal installation and recommended defaults
+- [SvelteDiff API](/docs/api/svelte-diff) — complete prop reference, including `compact` and `onProcessing`
+- [Comparisons](/compare) — evaluate `@humanspeak/svelte-diff` against `diff-match-patch`, `jsdiff`, and `diff2html`

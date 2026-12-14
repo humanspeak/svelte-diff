@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'PERFORMANCE',
         title: { prefix: 'processing ', accent: 'timing', end: '.' },
-        description: 'The `onProcessing` callback reports core diff time, cleanup time, total time, and final tuples together. Scale the generated documents to profile realistic content.',
+        description: 'The `onProcessing` callback reports core diff time, cleanup time, total time, and final tuples together. Scale the generated documents to profile realistic content. Read [Timing & Performance](/docs/guides/performance) and [Types & Exports](/docs/api/types).',
         snippet: demo,
         codeSnippet: code,
         notes,

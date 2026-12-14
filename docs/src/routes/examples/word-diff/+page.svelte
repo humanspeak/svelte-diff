@@ -21,7 +21,7 @@
         figId: 'FIG-001',
         tag: 'READABILITY',
         title: { prefix: 'compare ', accent: 'words', end: '.' },
-        description: 'Word tokens preserve spaces, tabs, punctuation, and case. Apostrophes and hyphens separate word runs. Unicode letters, marks, numbers, and underscores form runs; continuous CJK text is one token and emoji grapheme clusters are not guaranteed atomic. Cleanup applies only to character mode.',
+        description: 'Word tokens preserve spaces, tabs, punctuation, and case. Apostrophes and hyphens separate word runs. Unicode letters, marks, numbers, and underscores form runs; continuous CJK text is one token and emoji grapheme clusters are not guaranteed atomic. Cleanup applies only to character mode. Read the [Diff Modes guide](/docs/guides/diff-modes).',
         snippet: demo,
         codeSnippet: code,
         notes,

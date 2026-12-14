@@ -21,7 +21,7 @@
         figId: 'FIG-001',
         tag: 'READABILITY',
         title: { prefix: 'compare ', accent: 'lines', end: '.' },
-        description: 'Line tokens include their original LF, CRLF, or lone-CR endings, blank lines, and an unterminated final line. JSON and configuration are plain text: nothing is parsed, sorted, or normalized. Cleanup applies only to character mode.',
+        description: 'Line tokens include their original LF, CRLF, or lone-CR endings, blank lines, and an unterminated final line. JSON and configuration are plain text: nothing is parsed, sorted, or normalized. Cleanup applies only to character mode. Read the [Diff Modes guide](/docs/guides/diff-modes).',
         snippet: demo,
         codeSnippet: code,
         notes,

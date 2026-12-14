@@ -20,7 +20,7 @@
         figId: 'FIG-001',
         tag: 'READABILITY',
         title: { prefix: 'cleanup ', accent: 'modes', end: '.' },
-        description: 'One edit can have several valid segmentations. Compare raw, efficiency-cleaned, and semantic output for the same input before choosing a default.',
+        description: 'One edit can have several valid segmentations. Compare raw, efficiency-cleaned, and semantic output for the same input before choosing a default. Read the [Cleanup Modes guide](/docs/guides/cleanup) and [SvelteDiff API](/docs/api/svelte-diff).',
         snippet: demo,
         codeSnippet: code,
         notes,
