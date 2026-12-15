@@ -1,14 +1,5 @@
-import { rehypeKeepCase } from '@humanspeak/docs-kit/mdsvex'
-import {
-    demoManifestPlugin,
-    docMirrorsPlugin,
-    exampleMirrorsPlugin,
-    indexNowPlugin,
-    llmsFullPlugin,
-    llmsPlugin,
-    sitemapManifestPlugin,
-    socialCardsPlugin
-} from '@humanspeak/docs-kit/vite'
+import { docsKitRehypePlugins } from '@humanspeak/docs-kit/mdsvex'
+import { docsKitVitePlugins } from '@humanspeak/docs-kit/vite'
 import adapter from '@sveltejs/adapter-cloudflare'
 import { sveltekit } from '@sveltejs/kit/vite'
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
@@ -40,41 +31,30 @@ const highlighter = await createHighlighter({
 
 export default defineConfig({
     plugins: [
-        sitemapManifestPlugin({
-            blogDir: false,
-            extraPages: competitors.map((competitor) => ({
+        ...docsKitVitePlugins({
+config: docsConfig,
+comparisons: { ours, competitors },
+sitemap: {
+extraPages: competitors.map((competitor) => ({
                 route: `/compare/${competitor.slug}`,
                 source: 'src/lib/compare-data.ts'
             }))
-        }),
-        demoManifestPlugin({ split: true }),
-        docMirrorsPlugin({ siteUrl: docsConfig.url }),
-        exampleMirrorsPlugin({
-            siteUrl: docsConfig.url,
-            sourceBaseUrl: 'https://github.com/humanspeak/svelte-diff/blob/main/docs'
-        }),
-        llmsFullPlugin({
-            siteUrl: docsConfig.url,
-            pkgName: docsConfig.npmPackage,
-            prepend: 'static/llms-prepend.md',
-            append: 'static/llms-append.md'
-        }),
-        llmsPlugin({
-            siteUrl: docsConfig.url,
-            pkgName: docsConfig.name,
-            description:
-                'A Svelte 5 text-diff component with semantic cleanup, expected-pattern matching, typed custom renderers, reactive updates, and timing callbacks.',
-            comparisons: { ours, competitors },
-            prepend: 'static/llms-prepend.md',
-            append: 'static/llms-append.md'
-        }),
-        socialCardsPlugin({
-            npmPackage: docsConfig.npmPackage,
-            defaultTitle: docsConfig.name,
-            defaultDescription:
-                'Readable, reactive text diffs for Svelte 5 with full rendering control.',
-            defaultFeatures: docsConfig.defaultFeatures,
-            extraPages: [
+},
+exampleMirrors: {
+sourceBaseUrl: 'https://github.com/humanspeak/svelte-diff/blob/main/docs'
+},
+blogMirrors: false,
+llms: {
+description: 'A Svelte 5 text-diff component with semantic cleanup, expected-pattern matching, typed custom renderers, reactive updates, and timing callbacks.',
+prepend: 'static/llms-prepend.md',
+append: 'static/llms-append.md',
+fullOptions: {
+pkgName: docsConfig.npmPackage
+}
+},
+socialCards: {
+defaultDescription: 'Readable, reactive text diffs for Svelte 5 with full rendering control.',
+extraPages: [
                 {
                     ogSlug: 'compare',
                     ogTitle: 'Compare',
@@ -93,19 +73,19 @@ export default defineConfig({
                     ]
                 }))
             ]
-        }),
-        indexNowPlugin({
-            siteUrl: docsConfig.url,
-            key: indexNowKey,
-            productionMode: 'indexnow',
-            failOnError: false
-        }),
+},
+indexNow: {
+key: indexNowKey,
+productionMode: 'indexnow',
+failOnError: false
+}
+}),
         tailwindcss(),
         sveltekit({
             preprocess: [
                 vitePreprocess(),
                 mdsvex({
-                    rehypePlugins: [rehypeKeepCase],
+                    rehypePlugins: [...docsKitRehypePlugins],
                     extensions: ['.md', '.svx'],
                     highlight: {
                         highlighter: async (code, lang) => {

@@ -1,6 +1,7 @@
 import type { ComparisonOurs, Competitor } from '@humanspeak/docs-kit'
 
 export const ours: ComparisonOurs = {
+    docsBaseHref: '/docs/getting-started',
     name: 'Svelte Diff',
     npmPackage: '@humanspeak/svelte-diff',
     slug: 'svelte-diff',

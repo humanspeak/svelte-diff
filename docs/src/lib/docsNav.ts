@@ -1,5 +1,5 @@
 import { examples } from '#lib/examplesIndex.js'
-import type { Breadcrumb, NavSection, PagerItem } from '@humanspeak/docs-kit'
+import type { Breadcrumb, NavSection } from '@humanspeak/docs-kit'
 import {
     ArrowRightLeft,
     BookOpen,
@@ -110,10 +110,3 @@ export const buildBreadcrumbs = (pathname: string): Breadcrumb[] => {
     }
     return [{ title: match.title }]
 }
-
-// Prev/next reading order for PagerV2 on /docs/** — doc chapters only,
-// so pagination stays within the documentation tree.
-export const docsPagerItems: PagerItem[] = docsSections
-    .flatMap((section) => section.items)
-    .filter((item) => item.href.startsWith('/docs/'))
-    .map((item) => ({ href: item.href, label: `${item.title}.` }))
