@@ -20,7 +20,7 @@
 
     const { data }: { data: PageData } = $props()
     const packageStats = $derived(data.packageStats)
-    const tarballKb = $derived(
+    const tarballKiB = $derived(
         packageStats.tarballBytes === null
             ? null
             : Math.round(packageStats.tarballBytes / 102.4) / 10
@@ -119,8 +119,8 @@ Owner: Developer Experience`
         { k: 'timeout', v: '1', unit: 's', note: 'configurable default' },
         {
             k: 'tarball',
-            v: tarballKb === null ? '—' : String(tarballKb),
-            unit: tarballKb === null ? undefined : 'kB',
+            v: tarballKiB === null ? '—' : String(tarballKiB),
+            unit: tarballKiB === null ? undefined : 'KiB',
             note: 'packed from npm'
         },
         { k: 'licence', v: 'MIT', note: 'open source' }
