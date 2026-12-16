@@ -1,16 +1,16 @@
 {
-    "last_run": "2026-12-11",
-    "fetched_at": "2026-12-11T06:00:46Z",
+    "last_run": "2026-12-15",
+    "fetched_at": "2026-12-15T06:00:24Z",
     "project": "@humanspeak/svelte-diff",
     "self": {
         "npm": "@humanspeak/svelte-diff",
         "repo": "humanspeak/svelte-diff",
         "latest_version": "0.4.3",
         "last_publish": "2026-10-02",
-        "weekly_downloads": 172,
+        "weekly_downloads": 170,
         "stars": 10,
         "archived": false,
-        "pushed_at": "2026-12-07",
+        "pushed_at": "2026-12-14",
         "last_release": "2026-10-02",
         "svelte_peer": "^5.0.0",
         "error": null
@@ -21,7 +21,7 @@
             "repo": "kpdecker/jsdiff",
             "latest_version": "9.0.0",
             "last_publish": "2026-04-13",
-            "weekly_downloads": 215448242,
+            "weekly_downloads": 217253305,
             "stars": 9234,
             "archived": false,
             "pushed_at": "2026-12-08",
@@ -34,7 +34,7 @@
             "repo": "google/diff-match-patch",
             "latest_version": "1.0.5",
             "last_publish": "2020-05-20",
-            "weekly_downloads": 14301139,
+            "weekly_downloads": 14371860,
             "stars": 8130,
             "archived": true,
             "pushed_at": "2024-05-22",
@@ -45,12 +45,12 @@
         {
             "npm": "diff2html",
             "repo": "rtfpessoa/diff2html",
-            "latest_version": "3.8.14",
-            "last_publish": "2026-12-08",
-            "weekly_downloads": 804908,
+            "latest_version": "3.8.16",
+            "last_publish": "2026-12-11",
+            "weekly_downloads": 850679,
             "stars": 3444,
             "archived": false,
-            "pushed_at": "2026-12-08",
+            "pushed_at": "2026-12-11",
             "last_release": "2026-01-01",
             "svelte_peer": null,
             "error": null
@@ -62,7 +62,7 @@
             "repo": "rars/diff-match-patch-ts",
             "latest_version": "2.0.0",
             "last_publish": "2026-06-16",
-            "weekly_downloads": 288968,
+            "weekly_downloads": 286673,
             "stars": 21,
             "archived": false,
             "pushed_at": "2026-07-06",
@@ -77,10 +77,10 @@
             "repo": "MrWangJustToDo/git-diff-view",
             "latest_version": "0.1.8",
             "last_publish": "2026-10-15",
-            "weekly_downloads": 14257,
+            "weekly_downloads": 15508,
             "svelte_peer": "^5.0.0",
             "surfaced_on": "2026-09-13",
-            "note": "GitHub-style git-patch diff view (multi-framework). Shape overlaps non-goal (file/hunk view) but competes for 'svelte diff viewer'. 2026-10-17: 0.1.8 (10-15) added semantic-cleanup toggle + lezer highlighting; 8.5K/wk. Watchlist decision ticketed HUM-21 (refiled 2026-10-25; was HUM-183 in prior Paperclip instance). 2026-10-25: unchanged 0.1.8, 2.3K/wk. 2026-10-29: unchanged 0.1.8, 3.9K/wk. 2026-11-04: unchanged 0.1.8, 5.0K/wk. 2026-11-09: unchanged 0.1.8, 9.1K/wk. 2026-11-15: unchanged 0.1.8, 9.8K/wk. 2026-11-21: unchanged 0.1.8, 11.8K/wk. 2026-11-26: unchanged 0.1.8, 13.2K/wk. 2026-11-29: unchanged 0.1.8, 15.9K/wk. 2026-12-03: unchanged 0.1.8, 17.2K/wk. 2026-12-06: unchanged 0.1.8, 16.8K/wk (first dip, -2%). 2026-12-11: unchanged 0.1.8, 14.3K/wk (-15%, second dip)."
+            "note": "GitHub-style git-patch diff view (multi-framework). Shape overlaps non-goal (file/hunk view) but competes for 'svelte diff viewer'. 2026-10-17: 0.1.8 (10-15) added semantic-cleanup toggle + lezer highlighting; 8.5K/wk. Watchlist decision ticketed HUM-21 (refiled 2026-10-25; was HUM-183 in prior Paperclip instance). 2026-10-25: unchanged 0.1.8, 2.3K/wk. 2026-10-29: unchanged 0.1.8, 3.9K/wk. 2026-11-04: unchanged 0.1.8, 5.0K/wk. 2026-11-09: unchanged 0.1.8, 9.1K/wk. 2026-11-15: unchanged 0.1.8, 9.8K/wk. 2026-11-21: unchanged 0.1.8, 11.8K/wk. 2026-11-26: unchanged 0.1.8, 13.2K/wk. 2026-11-29: unchanged 0.1.8, 15.9K/wk. 2026-12-03: unchanged 0.1.8, 17.2K/wk. 2026-12-06: unchanged 0.1.8, 16.8K/wk (first dip, -2%). 2026-12-11: unchanged 0.1.8, 14.3K/wk (-15%, second dip). 2026-12-15: unchanged 0.1.8, 15.5K/wk (+8%, rebound)."
         }
     ],
     "open_gaps": [
@@ -119,39 +119,39 @@
     "config_corrections_pending": [],
     "delivery": {
         "channel": "slack_webhook",
-        "path": ".competitive-intel/reports/2026-12-11.md",
+        "path": ".competitive-intel/reports/2026-12-15.md",
         "reason": "SLACK_WEBHOOK_URL posted OK (HTTP 200); copy kept in reports/"
     },
     "compare_validation": {
         "diff": {
             "page": "vs-jsdiff",
             "validated_against_version": "9.0.0",
-            "validated_on": "2026-12-11",
+            "validated_on": "2026-12-15",
             "findings": []
         },
         "diff-match-patch": {
             "page": "vs-diff-match-patch",
             "validated_against_version": "1.0.5",
-            "validated_on": "2026-12-11",
+            "validated_on": "2026-12-15",
             "findings": []
         },
         "diff2html": {
             "page": "vs-diff2html",
-            "validated_against_version": "3.8.14",
-            "validated_on": "2026-12-11",
+            "validated_against_version": "3.8.16",
+            "validated_on": "2026-12-15",
             "findings": [
-                "prosThem 'maintained, with less frequent releases' stale after 25 releases 11-30..12-08 (HUM-298)"
+                "prosThem 'maintained, with less frequent releases' still stale; 3.8.15/3.8.16 on 12-11 (HUM-298)"
             ]
         }
     },
     "seo": {
         "export_date": "2026-11-23",
-        "trends_latest_date": "2026-12-07",
+        "trends_latest_date": "2026-12-12",
         "striking_distance": [
             {
                 "query": "diff2html",
-                "impressions": 102,
-                "position": 8.54
+                "impressions": 128,
+                "position": 8.46
             },
             {
                 "query": "svelte diff",
@@ -160,14 +160,17 @@
             },
             {
                 "query": "jsdiff",
+                "impressions": 28,
+                "position": 14.89
+            },
+            {
+                "query": "jsdiff npm",
                 "impressions": 24,
-                "position": 15.88
+                "position": 10.29
             }
         ],
         "underperforming_pages": [],
-        "recommendations_open": [
-            "link expected-patterns guide from / (guide 0 impressions in 28d to 11-30)"
-        ],
+        "recommendations_open": [],
         "recommendations_closed": [
             {
                 "rec": "investigate 'svelte diff' drop out of top 100",
@@ -188,24 +191,29 @@
                 "rec": "lift vs-jsdiff for 'jsdiff' - title/H1 lead with jsdiff",
                 "closed": "2026-11-26",
                 "how": "live title already 'jsdiff vs Svelte Diff | Compare'; CTR not judgeable at 51 impr/28d"
+            },
+            {
+                "rec": "link expected-patterns guide from / (guide 0 impressions in 28d to 11-30)",
+                "closed": "2026-12-15",
+                "how": "live homepage links /docs/guides/expected-patterns; guide absent from QueryHippo without_impressions (28d to 12-12)"
             }
         ],
         "sitemap": {
-            "day": "2026-12-05",
+            "day": "2026-12-12",
             "outcome": "ok",
             "urls": 26,
-            "with_impressions": 15
+            "with_impressions": 17
         }
     },
     "repo_triage": {
-        "since": "2026-12-06",
+        "since": "2026-12-11",
         "new_external_prs": 0,
         "new_external_issues": 0,
         "awaiting_your_reply": 0,
         "bot_prs": 7
     },
     "tickets": {
-        "last_checked": "2026-12-11",
+        "last_checked": "2026-12-15",
         "known": {
             "watchlist-git-diff-view-svelte": {
                 "identifier": "HUM-21",
@@ -229,9 +237,9 @@
     },
     "queryhippo": {
         "property_id": "6df31464-d166-4a4f-aa6f-df3224f8c681",
-        "last_evidence_id": "8c145505-eb39-4348-b32d-7b1173ae8fa2",
-        "data_as_of": "2026-12-07"
+        "last_evidence_id": "46397460-543e-42da-8034-cd41cd60ff85",
+        "data_as_of": "2026-12-12"
     },
-    "downloads_note": "2026-12-11: diff2html 3.5.0->3.8.14 burst; jsdiff +3%, dmp +4%, diff2html +5%, dmp-ts -9%; self 164->172; git-diff-view/svelte -15% to 14.3K.",
-    "branch_note": "2026-12-11: local competitive-intel branch 1 ahead / 3 behind origin/main; origin/main last commit 10-27; not moved"
+    "downloads_note": "2026-12-15: diff2html 3.8.14->3.8.16 (12-11); diff2html +6%, jsdiff +1%, dmp +0.5%, dmp-ts -1%; self 172->170; git-diff-view/svelte +8% to 15.5K.",
+    "branch_note": "2026-12-15: local competitive-intel branch 1 ahead / 4 behind origin/main; origin/main last commit 12-13 (#242); not moved"
 }
