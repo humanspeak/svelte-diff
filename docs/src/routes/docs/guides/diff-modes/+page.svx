@@ -27,6 +27,12 @@ description: Choose character, word, or line comparison while preserving exact t
 | `word` | Prose and identifiers | Whole word runs, separate whitespace and punctuation tokens |
 | `line` | Logs, configuration, source snapshots | Complete lines with their original terminators; no character refinement |
 
+## Comparing sentences and JSON
+
+For prose, use `word` to see edits within a sentence. For a sentence-by-sentence review, split both inputs with `Intl.Segmenter` using the same locale and sentence granularity, then compare one sentence per line with `line`. The added line breaks change the input, so keep the original text for exact reconstruction.
+
+For JSON, format both values with `JSON.stringify(value, null, 2)` and use `line` to see changed properties. This compares text. Reordered keys can appear as edits, and parsing can lose duplicate keys or numeric precision. For changes by property path or array identity, use a structural JSON comparison before rendering the results.
+
 ## Word comparison
 
 ```svelte
